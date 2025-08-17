@@ -1,0 +1,23 @@
+# Robots.txt for Zupne Cuts
+# https://zupnecuts.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Important pages
+Allow: /services
+Allow: /gallery
+Allow: /about
+Allow: /reviews
+Allow: /contact
+
+# Disallow admin or private areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+
+# Sitemap location
+Sitemap: https://zupnecuts.com/sitemap.xml
+
+# Crawl delay (optional - helps with server load)
+Crawl-delay: 1
